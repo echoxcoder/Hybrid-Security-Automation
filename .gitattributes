@@ -1,0 +1,6 @@
+*.py linguist-detectable=true
+*.ps1 linguist-detectable=true
+*.sh linguist-detectable=true
+*.bash linguist-detectable=true
+scripts/** linguist-vendored=false
+scripts/** linguist-generated=false
