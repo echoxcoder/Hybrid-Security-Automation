@@ -1,0 +1,14 @@
+==================================================
+SÄKERHETSRAPPORT - Nordhamn IT AB
+==================================================
+Analyserade system: 4
+Antal fynd: 4
+
+Fynd:
+--------------------------------------------------
+[HIGH] LINUX02 - R1: Brandvägg är avstängd
+[WARNING] LINUX02 - R2: Endast 12% ledigt diskutrymme
+[HIGH] WIN01 - R1: Brandvägg är avstängd
+[WARNING] WIN01 - R2: Endast 18% ledigt diskutrymme
+
+==================================================

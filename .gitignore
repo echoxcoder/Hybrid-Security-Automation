@@ -1,0 +1,18 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temporära filer
+*.tmp
+*.bak
+*.log
+
+# Miljö och lokala inställningar
+.env
+.venv/
+venv/
+
+# Operativsystem
+.DS_Store
+Thumbs.db
